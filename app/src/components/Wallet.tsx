@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { createPortal } from 'react-dom'
 import { Link } from 'react-router-dom'
 import { useAccount, useConnect, useDisconnect, useSwitchChain } from 'wagmi'
 import type { Connector } from 'wagmi'
@@ -21,7 +22,8 @@ export function WalletPicker({ onClose }: { onClose: () => void }) {
   const seen = new Set<string>()
   const unique = list.filter((c) => (seen.has(c.name) ? false : (seen.add(c.name), true)))
 
-  return (
+  // Rendered into <body> so the sticky, blurred nav can't trap it at the top of the page.
+  return createPortal(
     <div className="scrim" onClick={onClose} role="dialog" aria-modal="true" aria-label="Connect a wallet">
       <div className="modal" onClick={(e) => e.stopPropagation()}>
         <div className="modal-head">
@@ -44,7 +46,8 @@ export function WalletPicker({ onClose }: { onClose: () => void }) {
             <>No wallet yet? Coinbase Wallet works in any browser. Stack never asks for your recovery phrase or private key.</>}
         </div>
       </div>
-    </div>
+    </div>,
+    document.body,
   )
 }
 

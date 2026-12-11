@@ -2,7 +2,7 @@
 
 Read this file first. It is written so that any developer or AI assistant can pick up the project without asking the owner to explain it again. It covers what STACK is, why it is built this way, how the code fits together, what is done, what is left, and the owner's working rules.
 
-Last updated: 11 December 2026.
+Last updated: 11 December 2026 (afternoon).
 
 ---
 
@@ -98,7 +98,7 @@ stack/
         │   ├── Chrome.tsx      Logo, Nav, live price Ticker, Footer
         │   ├── Motion.tsx      HeroStack (animated falling blocks), DepositSplit (scroll "how it works"), Reveal
         │   ├── UI.tsx          useTx (send + wait + status), TxStatus, NeedWallet, MixBar, NavChart, CountUp, Page
-        │   └── Wallet.tsx      WalletPicker (EIP-6963: lists every installed browser wallet + Coinbase Wallet), ConnectButton
+        │   └── Wallet.tsx      WalletPicker (EIP-6963: lists every installed browser wallet + Coinbase Wallet; rendered with createPortal into <body>, because the nav's backdrop-filter traps position:fixed children), ConnectButton
         ├── lib/
         │   ├── chain.ts        wagmi config: Base Sepolia (app chain) + Base mainnet (prices); public RPCs; explorer URLs
         │   ├── stocks.ts       the 6 stocks, mainnet addresses, Chainlink feeds, brand colours
@@ -255,4 +255,5 @@ Then replace "_add Vercel URL_" and "_add X post link_" in `README.md`.
 - **~4–5 Dec:** the owner was picking an idea for Stocks Maxxing and wanted "a quiet but real pain point on Base that a sincere judge would pick".
 - **10 Dec:** research showed plain STACK (curated baskets + manager fee) was already built several times. Options offered: (1) STACK + skin-in-the-game + profit-only fees, (2) STACK as pitched, (3) a new idea. **The owner chose option 1.**
 - **10 Dec (night):** full build done in a cloud workspace (Foundry install blocked, so solcjs + Hardhat), then copied into `Godlyfiles/stack` and committed under the owner's name with no AI attribution. A copy archive was left in `Godlyfiles/_to_delete` for the owner to delete.
-- **11 Dec:** checked the folder; tests (11/11) and app build pass; app bytecode matches the source. Fixed the out-of-sync `contracts/package-lock.json` and the placeholder `npm test` script. Added `npm run verify` (Basescan verification). Wrote this handoff.
+- **11 Dec (afternoon):** pushed to GitHub; site live on Vercel at https://stack-on-base.vercel.app (project root `app`). Owner disliked the first look (primary-colour blocks), so the whole UI was restyled after popular Dribbble "web3 landing page" shots: monochrome, black hero, rounded bento cards, pill buttons, one lime accent, Geist font, **no gradients**. Fixed the wallet pop-up being stuck at the top of the page (moved into a portal). Owner prefers short answers and low token use.
+- **11 Dec (morning):** checked the folder; tests (11/11) and app build pass; app bytecode matches the source. Fixed the out-of-sync `contracts/package-lock.json` and the placeholder `npm test` script. Added `npm run verify` (Basescan verification). Wrote this handoff.
