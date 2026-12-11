@@ -40,7 +40,7 @@ Mirrored mainnet tokens (from `api.coinbase.com/v1/tokenized-stocks`): NVDAc, AA
 ### Tests
 
 ```
-cd contracts && npm install && npx hardhat test
+cd contracts && npm install && npm test
 ```
 11 tests: seed and lock, fair shares and receipts, no fee on loss, fee only above high-water mark with 80/20 split, no fee on recovering a loss, rebalance delay, mix validation, curator exit closes deposits, investors can always withdraw, track record and stats, faucet limit.
 
@@ -55,6 +55,8 @@ cd app && npm install && npm run dev
 1. Open `/deploy` in the running app, connect a browser wallet on Base Sepolia with ~0.01 test ETH.
 2. Press **Deploy everything**. It deploys the market, tUSDC, lists 6 stocks at live mainnet NAV, deploys the factory and publishes 3 sample portfolios (about 12 wallet confirmations). It resumes if interrupted.
 3. Paste the JSON it prints into `app/src/deployments.json`, commit, and redeploy the site.
+4. Optional: verify everything on Basescan with a free Etherscan API key (not a wallet key):
+   `cd contracts && ETHERSCAN_API_KEY=yourkey npm run verify`
 
 ## Built during the quest
 

@@ -3,6 +3,8 @@
 ## Checklist (deadline Dec 12, 2026, UTC; aim to finish by Dec 11 evening)
 - [ ] Confirm the "Apply Now" Google Form confirmation email from base.org/stocksmaxxing
 - [ ] Contracts deployed on Base Sepolia via /deploy, JSON pasted into app/src/deployments.json
+- [ ] Press "Sync prices from mainnet" on /deploy so test prices match today's mainnet NAV
+- [ ] Contracts verified on Basescan (`ETHERSCAN_API_KEY=... npm run verify` in contracts/)
 - [ ] Site live on Vercel, README links updated
 - [ ] Public GitHub repo GodlyDeveloper1/stack
 - [ ] Demo video recorded (under 2 minutes)
