@@ -20,7 +20,7 @@ Last updated: 11 December 2026 (afternoon).
 | Repo | `github.com/GodlyDeveloper1/stack` (pushed 11 Dec) |
 | Live site | https://stack-on-base.vercel.app (Vercel, root directory `app`, auto-deploys on every push to `main`) |
 | Owner's machine | 2018 Intel MacBook Pro, **no Homebrew**, VS Code + Terminal, Node/npm available |
-| Status | Code finished and tested. On GitHub and live on Vercel. **Contracts not deployed yet; not submitted.** See section 9. |
+| Status | Code finished and tested. On GitHub and live on Vercel. **Contracts deployed on Base Sepolia (11 Dec); not verified, not submitted.** See section 9. |
 
 ---
 
@@ -231,9 +231,9 @@ Then replace "_add Vercel URL_" and "_add X post link_" in `README.md`.
 | 2 | Website + app (19 routes), builds cleanly | done | ✅ |
 | 3 | README, SUBMISSION kit, this handoff | done | ✅ |
 | 4 | Basescan verify script (`npm run verify`) | done | ✅ (not yet run against a live deployment) |
-| 5 | Deploy on Base Sepolia via `/deploy` | **owner** (wallet) | ⬜ |
-| 6 | Paste JSON into `app/src/deployments.json`, commit | owner or AI | ⬜ |
-| 7 | "Sync prices from mainnet" on /deploy | owner (wallet) | ⬜ |
+| 5 | Deploy on Base Sepolia via `/deploy` (done 11 Dec 16:32 UTC, factory `0xb73bd9e9d68cf2738deeb80642de0680775e4de3`, deployer `0x1665Ea0A55F0995DC37818b0B362dEa13AEB5bC2`) | owner | ✅ |
+| 6 | Paste JSON into `app/src/deployments.json`, commit | AI | ✅ |
+| 7 | "Sync prices from mainnet" on /deploy | owner | ✅ (11 Dec; repeat before demo) |
 | 8 | Verify contracts (`npm run verify`) | owner (needs free API key) | ⬜ |
 | 9 | Push to GitHub `GodlyDeveloper1/stack` | owner | ✅ |
 | 10 | Vercel deploy (https://stack-on-base.vercel.app), README link | owner + AI | ✅ |

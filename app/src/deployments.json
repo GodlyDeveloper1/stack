@@ -1,1 +1,17 @@
-{}
+{
+  "chainId": 84532,
+  "deployer": "0x1665Ea0A55F0995DC37818b0B362dEa13AEB5bC2",
+  "block": 70423086,
+  "time": "2026-12-11 16:32 UTC",
+  "market": "0x22dff8d6de1d43a043f2068f666db4d6b2061d63",
+  "usdc": "0x5800d06414e8aea399e1acc855e4c4835f746ba8",
+  "factory": "0xb73bd9e9d68cf2738deeb80642de0680775e4de3",
+  "stocks": [
+    { "symbol": "tNVDAc", "address": "0x9466edce7f432A97ec3ba81762E6b7C2CDef4beF" },
+    { "symbol": "tAAPLc", "address": "0x14a9CDc8c6a21c8C41Af6D7f79d36B6fE523aEd4" },
+    { "symbol": "tTSLAc", "address": "0x6B65dcA5A964DE6B264cD3924f6c3fc126CFc57A" },
+    { "symbol": "tGOOGLc", "address": "0x29D765b64EeBd1a60586dCC888B15793E6902F85" },
+    { "symbol": "tMETAc", "address": "0x95390d707a8730E6D22579f8fF771D791d209929" },
+    { "symbol": "tCRCLc", "address": "0xccFf618C2597E0c6F99F415bfd7fE39436Ac58B6" }
+  ]
+}
