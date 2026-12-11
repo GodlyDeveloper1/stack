@@ -8,9 +8,9 @@ export function Logo({ size = 28 }: { size?: number }) {
   return (
     <Link to="/" className="logo" aria-label="Stack home">
       <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden>
-        <rect x="2" y="20" width="28" height="10" fill="#0038FF" stroke="#000" strokeWidth="2" />
-        <rect x="7" y="11" width="18" height="9" fill="#FFD500" stroke="#000" strokeWidth="2" />
-        <rect x="12" y="2" width="8" height="9" fill="#E4002B" stroke="#000" strokeWidth="2" />
+        <rect x="2" y="20" width="28" height="10" fill="currentColor" rx="2" />
+        <rect x="7" y="11" width="18" height="7" fill="currentColor" rx="2" />
+        <rect x="12" y="2" width="8" height="7" fill="#C8F169" rx="2" />
       </svg>
       stack
     </Link>
@@ -67,7 +67,7 @@ export function Footer() {
       <div className="wrap">
         <div className="cols">
           <div className="stackv">
-            <div style={{ filter: 'invert(0)' }}><span style={{ fontWeight: 900, fontSize: 40, letterSpacing: '-0.05em' }}>stack</span></div>
+            <div style={{ filter: 'invert(0)' }}><span style={{ fontWeight: 600, fontSize: 40, letterSpacing: '-0.05em' }}>stack</span></div>
             <p className="small" style={{ opacity: .8 }}>Portfolios of tokenized US stocks on Base, run by curators who invest their own money alongside you.</p>
             <p className="small" style={{ opacity: .6 }}>Tokenized stocks on Base are offered only to persons outside the United States in eligible jurisdictions. Nothing on this site is investment advice. The testnet app uses stand-in tokens with no value.</p>
           </div>

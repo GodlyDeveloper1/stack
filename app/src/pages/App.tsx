@@ -126,7 +126,7 @@ export function Leaderboard() {
             <tbody>
               {curators.map((c, i) => (
                 <tr key={c.curator} style={i === 0 ? { background: 'var(--yellow)' } : undefined}>
-                  <td className="num" style={{ fontWeight: 900, fontSize: 24 }}>{i + 1}</td>
+                  <td className="num" style={{ fontWeight: 500, fontSize: 22 }}>{i + 1}</td>
                   <td><b>{c.handle || short(c.curator)}</b><br /><a className="small link" href={`${EXPLORER}/address/${c.curator}`} target="_blank" rel="noreferrer">{short(c.curator)}</a></td>
                   <td className={`r num ${c.best >= 0 ? 'up' : 'down'}`} style={{ fontSize: 22 }}>{pct(c.best, 1)}</td>
                   <td className="r num">{usd(c.aum)}</td><td className="r num">{c.investors}</td><td className="r num">{usd(c.earned)}</td>
@@ -313,7 +313,7 @@ export function Portfolio() {
               <thead><tr><th>Stock</th><th className="r">Target</th><th className="r">Shares</th><th className="r">Value</th></tr></thead>
               <tbody>{hs.map((s, i) => {
                 const m = map[s.toLowerCase()]
-                return (<tr key={s}><td><span className="dot" style={{ background: m?.color, border: '2px solid #000', marginRight: 8 }} /><b>{m?.ticker ?? short(s)}</b> <span className="small muted">{m?.name}</span></td>
+                return (<tr key={s}><td><span className="dot" style={{ background: m?.color, border: '1px solid rgba(0,0,0,.15)', marginRight: 8 }} /><b>{m?.ticker ?? short(s)}</b> <span className="small muted">{m?.name}</span></td>
                   <td className="r num">{v.weights[i] / 100}%</td><td className="r num">{(Number(hb[i]) / 1e8).toFixed(4)}</td><td className="r num">{usd(fromUsdc(hu[i]))}</td></tr>)
               })}</tbody>
             </table>
@@ -392,7 +392,7 @@ function CuratorTools({ vault, onDone }: { vault: `0x${string}`; onDone: () => v
       {d?.stocks.map((s) => (
         <div className="row between" key={s.address}><span>{map[s.address.toLowerCase()]?.ticker}</span><input className="input" style={{ width: 90 }} inputMode="numeric" value={w[s.address] ?? ''} placeholder="0" onChange={(e) => setW({ ...w, [s.address]: Number(e.target.value.replace(/\D/g, '')) || 0 })} aria-label={`Weight for ${s.symbol}`} /></div>
       ))}
-      <p className={`small ${total === 100 ? '' : 'down'}`} style={{ color: total === 100 ? '#FFD500' : undefined }}>Total {total}%{total !== 100 && ', needs to be 100%'}</p>
+      <p className={`small ${total === 100 ? '' : 'down'}`} style={{ color: total === 100 ? '#C8F169' : undefined }}>Total {total}%{total !== 100 && ', needs to be 100%'}</p>
       <div className="row">
         <button className="btn yellow" disabled={tx.busy || total !== 100 || picked.length < 2} onClick={async () => { await tx.send({ address: vault, abi: vaultAbi, functionName: 'queueRebalance', args: [picked.map(([a]) => a), picked.map(([, x]) => x * 100)] }, { done: 'Announced on-chain.' }); onDone() }}>Announce new mix</button>
         <button className="btn ghost" disabled={tx.busy} onClick={async () => { await tx.send({ address: vault, abi: vaultAbi, functionName: 'cancelRebalance' }, { done: 'Cancelled.' }); onDone() }}>Cancel pending</button>
@@ -451,7 +451,7 @@ export function Create() {
               const p = Number((prices.data?.[i]?.result as bigint) ?? 0n) / 1e8
               return (
                 <div key={s.address} className="row between" style={{ borderBottom: 'var(--thin)', padding: '8px 0' }}>
-                  <span><span className="dot" style={{ background: m?.color, border: '2px solid #000', marginRight: 8 }} /><b>{m?.ticker}</b> <span className="small muted">{m?.name} · ${p.toFixed(2)}</span></span>
+                  <span><span className="dot" style={{ background: m?.color, border: '1px solid rgba(0,0,0,.15)', marginRight: 8 }} /><b>{m?.ticker}</b> <span className="small muted">{m?.name} · ${p.toFixed(2)}</span></span>
                   <input className="input" style={{ width: 90 }} inputMode="numeric" value={w[s.address] ?? ''} placeholder="0" onChange={(e) => setW({ ...w, [s.address]: Number(e.target.value.replace(/\D/g, '')) || 0 })} aria-label={`Weight for ${m?.ticker}`} />
                 </div>)
             })}

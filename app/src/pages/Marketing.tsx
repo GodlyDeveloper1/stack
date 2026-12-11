@@ -51,7 +51,7 @@ export function Curators() {
             <div style={{ marginTop: 20 }}><Link className="btn yellow" to="/app/create">Publish a portfolio</Link></div>
           </div>
           <div className="stackv" style={{ gap: 24 }}>
-            <div className="card on-blue" style={{ background: 'var(--blue)', color: '#fff', padding: 36 }}>
+            <div className="card on-blue" style={{ background: 'var(--ink)', color: '#fff', padding: 36 }}>
               <h3>What you earn</h3>
               <p style={{ marginTop: 12 }}>Say 200 people invest $500 each, $100,000 in total, and the portfolio gains 15% in a year. That is $15,000 of profit. With a 20% fee, $3,000 is paid when they withdraw. You keep {100 - FEES.stackShare}%, which is $2,400. Stack keeps {FEES.stackShare}%.</p>
             </div>
@@ -119,7 +119,7 @@ export function Pricing() {
         <div className="wrap grid g3 cells">
           <div className="stackv on-yellow" style={{ background: 'var(--yellow)' }}><h3>Investors</h3><span className="big-num">$0</span><p>to deposit, hold or withdraw. If you withdraw with a gain above your high-water mark, the curator's fee comes out of that gain.</p></div>
           <div className="stackv"><h3>Curators</h3><span className="big-num">0–{FEES.perfMax}%</span><p>of investors' profit, set by you when you publish and fixed after. You keep {100 - FEES.stackShare}% of every fee.</p></div>
-          <div className="stackv on-blue" style={{ background: 'var(--blue)', color: '#fff' }}><h3>Stack</h3><span className="big-num">{FEES.stackShare}%</span><p>of curator fees, and nothing else. We earn only when investors and curators both win.</p></div>
+          <div className="stackv on-blue" style={{ background: 'var(--ink)', color: '#fff' }}><h3>Stack</h3><span className="big-num">{FEES.stackShare}%</span><p>of curator fees, and nothing else. We earn only when investors and curators both win.</p></div>
         </div>
         <div className="wrap" style={{ marginTop: 40 }}>
           <p className="muted">Each trade inside a portfolio pays the market's swap fee (0.10% on the test market; on mainnet whatever the Aerodrome pool charges) and Base network fees, which are usually under a cent.</p>

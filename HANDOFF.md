@@ -17,9 +17,10 @@ Last updated: 11 December 2026.
 | Network | Base Sepolia testnet (chain id 84532). The rules say testnet entries are not judged less favorably, so nothing is spent on mainnet. |
 | Owner | Eazi (Oladokun Olumide), GitHub `GodlyDeveloper1`, email godlydeveloper1@gmail.com. The site credits Diaguren Labs (RC 9187158), Lagos. |
 | Local folder | `~/Documents/Godlyfiles/stack` (= `/Users/godlydeveloper/Documents/Godlyfiles/stack`) |
-| Planned repo | `github.com/GodlyDeveloper1/stack` (not created or pushed yet) |
+| Repo | `github.com/GodlyDeveloper1/stack` (pushed 11 Dec) |
+| Live site | https://stack-on-base.vercel.app (Vercel, root directory `app`, auto-deploys on every push to `main`) |
 | Owner's machine | 2018 Intel MacBook Pro, **no Homebrew**, VS Code + Terminal, Node/npm available |
-| Status | Code finished and tested. **Not deployed, not pushed, not hosted, not submitted.** See section 9. |
+| Status | Code finished and tested. On GitHub and live on Vercel. **Contracts not deployed yet; not submitted.** See section 9. |
 
 ---
 
@@ -91,7 +92,7 @@ stack/
     ├── public/favicon.svg
     └── src/
         ├── main.tsx            providers (wagmi, react-query) + all routes
-        ├── styles.css          whole design system (red #E4002B, yellow #FFD500, blue #0038FF, black, white; "stacked blocks" look)
+        ├── styles.css          whole design system: modern monochrome Web3 look taken from popular Dribbble shots (black hero, white/grey sections, hairline borders, rounded bento cards, pill buttons, one lime accent #C8F169, Geist font). NO gradients (owner asked). Old class names on-red/on-blue/on-yellow are kept but now mean dark/dark/light-grey sections
         ├── deployments.json    ← EMPTY "{}" until the owner deploys. Paste the /deploy output here.
         ├── components/
         │   ├── Chrome.tsx      Logo, Nav, live price Ticker, Footer
@@ -234,8 +235,8 @@ Then replace "_add Vercel URL_" and "_add X post link_" in `README.md`.
 | 6 | Paste JSON into `app/src/deployments.json`, commit | owner or AI | ⬜ |
 | 7 | "Sync prices from mainnet" on /deploy | owner (wallet) | ⬜ |
 | 8 | Verify contracts (`npm run verify`) | owner (needs free API key) | ⬜ |
-| 9 | Push to GitHub `GodlyDeveloper1/stack` | owner | ⬜ |
-| 10 | Vercel deploy, update README links | owner + AI | ⬜ |
+| 9 | Push to GitHub `GodlyDeveloper1/stack` | owner | ✅ |
+| 10 | Vercel deploy (https://stack-on-base.vercel.app), README link | owner + AI | ✅ |
 | 11 | Click through the live site with a real wallet (nothing has run on a live chain yet) | owner + AI | ⬜ |
 | 12 | Record demo video, X post tagging @buildonbase | owner | ⬜ |
 | 13 | Submit the form (X link + track) | owner | ⬜ |

@@ -69,7 +69,7 @@ export function NavChart({ points, height = 220, invert = false }: { points: { t
   let d = `M0 ${y(points[0].nav)}`
   points.forEach((p) => { d += ` H${x(p.time)} V${y(p.nav)}` })
   d += ` H${w}`
-  const stroke = invert ? '#FFD500' : '#0038FF'
+  const stroke = invert ? '#C8F169' : '#0B0B0C'
   return (
     <svg viewBox={`0 0 ${w} ${height}`} width="100%" height={height} preserveAspectRatio="none" role="img" aria-label="Value per share over time">
       <line x1="0" x2={w} y1={y(1)} y2={y(1)} stroke={invert ? '#fff' : '#000'} strokeWidth="1.5" strokeDasharray="6 6" opacity=".5" />

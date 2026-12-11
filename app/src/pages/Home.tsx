@@ -87,8 +87,8 @@ export default function Home() {
       <section className="slab on-blue">
         <div className="wrap stackv" style={{ gap: 56 }}>
           <Reveal><h2 style={{ maxWidth: '14ch' }}>Two rules, written into the contract.</h2></Reveal>
-          <div className="grid g2" style={{ gap: 0, border: '4px solid #fff' }}>
-            <div style={{ padding: 36, borderRight: '4px solid #fff' }} className="stackv">
+          <div className="grid g2" style={{ gap: 0, border: '1px solid #232326', borderRadius: 20 }}>
+            <div style={{ padding: 36, borderRight: '1px solid #232326' }} className="stackv">
               <span className="big-num">{FEES.lockDays} days</span>
               <h3>Curators invest first, and you can see if they leave.</h3>
               <p>To publish a portfolio, a curator puts in at least ${FEES.minSeed} of their own money, locked for {FEES.lockDays} days. If they later pull out more than half, the portfolio closes to new money and shows “curator exited” to everyone.</p>

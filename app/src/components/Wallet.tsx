@@ -7,7 +7,7 @@ import { short } from '../lib/format'
 
 function WalletIcon({ c }: { c: Connector }) {
   if (c.icon) return <img src={c.icon} alt="" />
-  const fill = c.id === 'coinbaseWalletSDK' ? '#0038FF' : '#FFD500'
+  const fill = c.id === 'coinbaseWalletSDK' ? '#0B0B0C' : '#C8F169'
   return <svg className="wi" viewBox="0 0 32 32"><rect width="32" height="32" fill={fill} /><rect x="8" y="11" width="16" height="11" fill="#000" /></svg>
 }
 

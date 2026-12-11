@@ -29,4 +29,4 @@ One deposit buys every stock in a curator's portfolio. Curators must put their o
 
 Built for Stocks Maxxing @buildonbase
 
-[video] [link]
+[video] https://stack-on-base.vercel.app

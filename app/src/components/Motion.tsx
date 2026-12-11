@@ -3,7 +3,7 @@ import { useRef } from 'react'
 import { COLORS } from '../lib/stocks'
 
 const HERO = [
-  { t: 'NVDAc', w: 40, c: COLORS.blue, fg: '#fff' },
+  { t: 'NVDAc', w: 40, c: COLORS.blue, fg: '#0B0B0C' },
   { t: 'AAPLc', w: 25, c: COLORS.red, fg: '#fff' },
   { t: 'GOOGLc', w: 20, c: COLORS.yellow, fg: '#000' },
   { t: 'TSLAc', w: 15, c: COLORS.paper, fg: '#000' },
@@ -49,7 +49,7 @@ function HeroBlock({ b, i, k, next, reduce }: { b: typeof HERO[0]; i: number; k:
 }
 
 const SPLIT = [
-  { t: 'NVDAc', w: 0.4, c: COLORS.blue, fg: '#fff' },
+  { t: 'NVDAc', w: 0.4, c: COLORS.blue, fg: '#0B0B0C' },
   { t: 'AAPLc', w: 0.25, c: COLORS.red, fg: '#fff' },
   { t: 'GOOGLc', w: 0.2, c: COLORS.yellow, fg: '#000' },
   { t: 'TSLAc', w: 0.15, c: COLORS.ink, fg: '#fff' },
@@ -83,13 +83,13 @@ export function DepositSplit() {
 
 function SplitBlock({ b, i, p }: { b: typeof SPLIT[0]; i: number; p: MotionValue<number> }) {
   const flex = useTransform(p, (v) => `${0.25 + (b.w - 0.25) * v} 0 0`)
-  const bg = useTransform(p, [0, 0.35], [COLORS.blue, b.c])
+  const bg = useTransform(p, [0, 0.35], [COLORS.ink, b.c])
   const fg = useTransform(p, [0, 0.35], ['#fff', b.fg])
-  const border = useTransform(p, [0, 0.3], ['0px solid #000', '4px solid #000'])
+  const border = useTransform(p, [0, 0.3], ['0px solid #161618', '6px solid #161618'])
   const amount = useTransform(p, (v) => (v < 0.3 ? (i === 0 ? '$1,000 USDC' : '') : `$${Math.round(1000 * b.w).toLocaleString()} of ${b.t}`))
   const w = useTransform(p, (v) => (v < 0.3 ? '' : `${Math.round(b.w * 100)}%`))
   return (
-    <motion.div style={{ flex, background: bg, color: fg, borderTop: i ? border : '0', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', padding: '16px 24px', fontWeight: 900, fontSize: 'clamp(22px,2.6vw,38px)', letterSpacing: '-0.04em' }}>
+    <motion.div style={{ flex, background: bg, color: fg, borderTop: i ? border : '0', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', padding: '16px 24px', fontWeight: 500, fontSize: 'clamp(22px,2.6vw,38px)', letterSpacing: '-0.04em' }}>
       <motion.span>{amount}</motion.span>
       <motion.span style={{ fontWeight: 200 }}>{w}</motion.span>
     </motion.div>

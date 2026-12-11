@@ -4,7 +4,7 @@
 
 Built for **Base Stocks Maxxing** (Programmable Stock Markets track; also fits Meme & Community through the public curator leaderboard).
 
-- App: _add Vercel URL_
+- App: https://stack-on-base.vercel.app
 - Demo video: _add X post link_
 - Network: Base Sepolia (testnet entries are judged equally per the official rules)
 
