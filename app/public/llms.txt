@@ -1,0 +1,9 @@
+# Stack
+> Copy-invest in curators' portfolios of tokenized US stocks on Base with one USDC deposit. Non-custodial vaults; curators invest first and are paid only from profit.
+
+- [Agent skill file](https://stack-on-base.vercel.app/agents.md)
+- [Developer docs](https://stack-on-base.vercel.app/docs)
+- [Security model](https://stack-on-base.vercel.app/security)
+- [Pricing](https://stack-on-base.vercel.app/pricing)
+- [FAQ](https://stack-on-base.vercel.app/faq)
+- [Source](https://github.com/GodlyDeveloper1/stack)

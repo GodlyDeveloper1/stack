@@ -152,7 +152,7 @@ export function About() {
           <div className="stackv">
             <p className="lead">Most people in the world can't open a US brokerage account easily, but plenty of them know which companies they believe in. Tokenized stocks on Base finally put those companies in a normal wallet. We want a good portfolio to be as easy to buy as a single token, and a good investor to be paid fairly for sharing theirs.</p>
             <p>Stack is non-custodial software. We don't hold anyone's money, we don't give investment advice, and we don't pick the stocks. Curators do, with their own money in.</p>
-            <p><b>Founder:</b> Oladokun Olumide, lead developer at Diaguren Labs (RC 9187158).<br /><b>Contact:</b> <a className="link" href="mailto:godlydeveloper1@gmail.com">godlydeveloper1@gmail.com</a></p>
+            <p><b>Founder:</b> Oladokun Olumide, lead developer at Diaguren Labs (RC 9187158).<br /><b>Contact:</b> <a className="link" href="mailto:godlydeveloper1@gmail.com">godlydeveloper1@gmail.com</a><br /><b>X:</b> <a className="link" href="https://x.com/DiagurenDev">@DiagurenDev</a> · <b>GitHub:</b> <a className="link" href="https://github.com/GodlyDeveloper1/stack">GodlyDeveloper1/stack</a></p>
           </div>
         </div>
       </section>

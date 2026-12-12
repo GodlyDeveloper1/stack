@@ -73,7 +73,7 @@ export function Footer() {
           </div>
           <div><h4>Product</h4><Link to="/investors">For investors</Link><Link to="/curators">For curators</Link><Link to="/app/explore">Portfolios</Link><Link to="/app/leaderboard">Leaderboard</Link><Link to="/pricing">Pricing</Link></div>
           <div><h4>Trust</h4><Link to="/security">Security</Link><Link to="/docs">Developer docs</Link><Link to="/docs#addresses">Contract addresses</Link><a href="https://github.com/GodlyDeveloper1/stack">Source code</a></div>
-          <div><h4>Company</h4><Link to="/about">About</Link><Link to="/terms">Terms</Link><Link to="/privacy">Privacy</Link><Link to="/faq">FAQ</Link></div>
+          <div><h4>Company</h4><Link to="/about">About</Link><Link to="/terms">Terms</Link><Link to="/privacy">Privacy</Link><Link to="/faq">FAQ</Link><a href="mailto:godlydeveloper1@gmail.com">Contact</a><a href="/agents.md">For AI agents</a></div>
         </div>
         <div className="row between small" style={{ marginTop: 56, opacity: .6 }}>
           <span>© 2026 Stack, built by Diaguren Labs (RC 9187158), Lagos</span>

@@ -84,7 +84,7 @@ export function CountUp({ value, format }: { value: number; format: (n: number) 
   const seen = useInView(ref, { once: true })
   return (
     <motion.span ref={ref} className="num">
-      {seen ? <Counter to={value} format={format} /> : format(0)}
+      {seen ? <Counter to={value} format={format} /> : format(value)}
     </motion.span>
   )
 }

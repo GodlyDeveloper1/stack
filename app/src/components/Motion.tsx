@@ -23,7 +23,7 @@ export function HeroStack() {
       <motion.div style={{ flex: 1, display: 'flex', alignItems: 'flex-start', padding: 22 }} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.4 }}>
         <div className="stackv" style={{ gap: 6 }}>
           <span className="pill yellow">Sample portfolio “AI builders”</span>
-          <span className="small muted">One deposit, four stocks. Curator owns 18% of it.</span>
+          <span className="small muted">One deposit, four stocks. The curator invests first.</span>
         </div>
       </motion.div>
     </div>
