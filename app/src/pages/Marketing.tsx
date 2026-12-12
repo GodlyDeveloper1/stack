@@ -162,8 +162,8 @@ export function About() {
           <div className="steps">
             {[
               ['Now', 'Live on Base Sepolia with stand-in tokens priced from mainnet Chainlink NAV feeds.', true],
-              ['Next', 'External audit of StackVault and StackFactory, Aerodrome execution adapter with NAV checks.', false],
-              ['Then', 'Mainnet launch with Coinbase tokenized stocks, curators publishing from X through Bankr.', false],
+              ['Next', 'External audit of StackVault and StackFactory, Aerodrome execution adapter with NAV checks, gas covered for investors through a Base paymaster.', false],
+              ['Q1 2027', 'Mainnet launch with Coinbase tokenized stocks, curators publishing from X through Bankr.', false],
             ].map(([t, d, done], i) => (
               <div className={`step ${done ? 'done' : ''}`} key={String(t)}><span className="n">{i + 1}</span><div><h4>{t}</h4><p className="muted">{d}</p></div></div>
             ))}

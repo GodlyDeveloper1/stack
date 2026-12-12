@@ -3,7 +3,7 @@
 Stack lets anyone buy a curator's portfolio of tokenized US stocks on Base with one USDC deposit. Each portfolio is its own non-custodial vault contract. Curators invest first and earn only a share of profit (max 30%, above each investor's high-water mark).
 
 ## Network
-- Base Sepolia (chain id 84532). Stand-in stock tokens with no value. Mainnet launch after audit.
+- Base Sepolia (chain id 84532). Stand-in stock tokens with no value. Mainnet launch after audit, targeted for Q1 2027.
 - Factory: 0xb73bd9e9d68cf2738deeb80642de0680775e4de3
 - Test USDC (6 decimals): 0x5800d06414e8aea399e1acc855e4c4835f746ba8
 - All addresses: https://stack-on-base.vercel.app/docs#addresses

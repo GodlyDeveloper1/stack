@@ -15,6 +15,13 @@ export default function Docs() {
     <Page color="on-ink" title="Developer docs" intro="Contracts, addresses and how to read a Stack portfolio from your own app or agent.">
       <section className="slab">
         <div className="wrap stackv" style={{ gap: 28 }}>
+          <h2>Built on Base</h2>
+          <div className="grid g3 cells">
+            <div className="stackv"><h3>Coinbase tokenized stocks</h3><p>Portfolios hold the tokenized equities Coinbase issues on Base. On Base Sepolia, stand-in tokens are priced from the mainnet Chainlink NAV feeds of the real ones.</p></div>
+            <div className="stackv"><h3>Basenames</h3><p>Curators can publish under a Basename (name.base.eth). Stack resolves it on Base mainnet and shows a check mark only when it points to the curator's own wallet.</p></div>
+            <div className="stackv"><h3>Base Account</h3><p>Investors can join with a Base Account smart wallet, using a passkey and no browser extension. Mainnet adds a paymaster so deposits cost the investor no gas.</p></div>
+          </div>
+          <p>AI agents: read the <a className="link" href="/agents.md">skill file</a> or <a className="link" href="/llms.txt">llms.txt</a>.</p>
           <h2>Architecture</h2>
           <div className="grid g3 cells">
             <div className="stackv"><h3>StackFactory</h3><p>Publishes portfolios, holds protocol settings (20% of curator fees, 30% fee cap, $50 minimum seed, 7-day lock, rebalance notice), keeps the receipts ledger and public stats.</p></div>

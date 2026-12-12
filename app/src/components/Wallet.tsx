@@ -37,7 +37,7 @@ export function WalletPicker({ onClose }: { onClose: () => void }) {
               try { await connectAsync({ connector: c, chainId: APP_CHAIN.id }); onClose() } catch { /* shown below */ } finally { setBusy(undefined) }
             }}>
             <WalletIcon c={c} />
-            <span style={{ flex: 1 }}>{c.name === 'Injected' ? 'Browser wallet' : c.name}</span>
+            <span style={{ flex: 1 }}>{c.name === 'Injected' ? 'Browser wallet' : c.id === 'coinbaseWalletSDK' ? 'Base Account (Smart Wallet, passkey, no extension)' : c.name}</span>
             {busy === c.uid && <span className="small">Check your wallet</span>}
           </button>
         ))}

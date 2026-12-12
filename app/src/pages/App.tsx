@@ -1,3 +1,4 @@
+import { CuratorName } from '../components/Basename'
 import { useMemo, useState, type ReactNode } from 'react'
 import { Link, NavLink, useParams } from 'react-router-dom'
 import { useAccount, useReadContract, useReadContracts } from 'wagmi'
@@ -66,7 +67,7 @@ function mix(v: VaultSummary, map: ReturnType<typeof useStockMap>) {
 function VaultRow({ v, map }: { v: VaultSummary; map: ReturnType<typeof useStockMap> }) {
   return (
     <Link to={`/app/p/${v.address}`} className="card" style={{ display: 'grid', gridTemplateColumns: 'minmax(0,2fr) minmax(0,1.4fr) repeat(3, minmax(0,1fr))', gap: 20, alignItems: 'center', marginTop: -2 }}>
-      <div className="stackv" style={{ gap: 4 }}><h4>{v.name}</h4><span className="small muted">{v.handle || short(v.curator)} · {v.investors} investors</span></div>
+      <div className="stackv" style={{ gap: 4 }}><h4>{v.name}</h4><span className="small muted"><CuratorName handle={v.handle} curator={v.curator} fallback={short(v.curator)} /> · {v.investors} investors</span></div>
       <MixBar parts={mix(v, map)} />
       <div className={`num ${performance(v) >= 0 ? 'up' : 'down'}`} style={{ fontSize: 26, fontWeight: 300 }}>{pct(performance(v), 1)}</div>
       <div className="small"><b>{(skin(v) * 100).toFixed(0)}%</b><br />curator's own</div>
@@ -127,7 +128,7 @@ export function Leaderboard() {
               {curators.map((c, i) => (
                 <tr key={c.curator} style={i === 0 ? { background: 'var(--yellow)' } : undefined}>
                   <td className="num" style={{ fontWeight: 500, fontSize: 22 }}>{i + 1}</td>
-                  <td><b>{c.handle || short(c.curator)}</b><br /><a className="small link" href={`${EXPLORER}/address/${c.curator}`} target="_blank" rel="noreferrer">{short(c.curator)}</a></td>
+                  <td><b><CuratorName handle={c.handle} curator={c.curator} fallback={short(c.curator)} /></b><br /><a className="small link" href={`${EXPLORER}/address/${c.curator}`} target="_blank" rel="noreferrer">{short(c.curator)}</a></td>
                   <td className={`r num ${c.best >= 0 ? 'up' : 'down'}`} style={{ fontSize: 22 }}>{pct(c.best, 1)}</td>
                   <td className="r num">{usd(c.aum)}</td><td className="r num">{c.investors}</td><td className="r num">{usd(c.earned)}</td>
                 </tr>
@@ -283,7 +284,7 @@ export function Portfolio() {
         )}
         <div className="grid g2" style={{ gap: 40, alignItems: 'start' }}>
           <div className="stackv" style={{ gap: 20 }}>
-            <span className="small">Curated by <a className="link" href={`${EXPLORER}/address/${v.curator}`} target="_blank" rel="noreferrer">{v.handle || short(v.curator)}</a> · launched {date(v.createdAt)}</span>
+            <span className="small">Curated by <a className="link" href={`${EXPLORER}/address/${v.curator}`} target="_blank" rel="noreferrer"><CuratorName handle={v.handle} curator={v.curator} fallback={short(v.curator)} /></a> · launched {date(v.createdAt)}</span>
             <h1 style={{ fontSize: 'clamp(40px,5vw,72px)' }}>{v.name}</h1>
             {v.thesis && <p className="lead">{v.thesis}</p>}
             <MixBar parts={mix(v, map)} />
@@ -443,7 +444,7 @@ export function Create() {
           <h2>Publish a portfolio</h2>
           <div className="field"><label htmlFor="n">Name</label><input id="n" className="input" maxLength={40} value={name} onChange={(e) => setName(e.target.value)} placeholder="AI builders" /></div>
           <div className="field"><label htmlFor="t">What is it for? (investors read this first)</label><textarea id="t" className="input" rows={3} value={thesis} onChange={(e) => setThesis(e.target.value)} placeholder="Companies selling the picks and shovels of AI, held for at least a year." /></div>
-          <div className="field"><label htmlFor="h">Your public handle (optional)</label><input id="h" className="input" value={handle} onChange={(e) => setHandle(e.target.value)} placeholder="@yourname" /></div>
+          <div className="field"><label htmlFor="h">Your public handle (optional)</label><input id="h" className="input" value={handle} onChange={(e) => setHandle(e.target.value)} placeholder="yourname.base.eth or @yourname" /></div>
           <div className="field">
             <label>Stocks and weights (%)</label>
             {d?.stocks.map((s, i) => {
